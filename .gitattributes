@@ -1,0 +1,7 @@
+# File hashes cover the exact bytes checked by the replay programs.
+* -text
+*.npz binary
+*.png binary
+*.zip binary
+*.gz binary
+*.py diff=python

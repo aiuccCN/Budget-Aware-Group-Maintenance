@@ -1,0 +1,9 @@
+stage,jobs_at_risk,disposition,jobs,histories
+A,202,eligible,202,119
+B,202,cycle_end_before_restart,7,7
+B,202,eligible,169,112
+B,202,intervening_work,26,26
+C,169,cycle_end_before_review,1,1
+C,169,eligible,163,110
+C,169,intervening_work,4,4
+C,169,not_operating_at_review,1,1

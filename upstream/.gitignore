@@ -1,0 +1,9 @@
+# Only source and its documentation belong in this subtree.
+*
+!*/
+!*.py
+!README.md
+!.gitignore
+__pycache__/
+.env*/
+.venv*/

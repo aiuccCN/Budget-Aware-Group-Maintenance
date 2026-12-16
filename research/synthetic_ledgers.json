@@ -1,0 +1,8 @@
+{
+  "fee_check/records.jsonl.gz": 1920,
+  "holdout_fixed/cycles.jsonl.gz": 720,
+  "motif_cycle/pairs.jsonl.gz": 480,
+  "phase/phase_records.jsonl.gz": 720,
+  "variance_full/ledger.jsonl.gz": 960,
+  "variance_full/replication.jsonl.gz": 40
+}

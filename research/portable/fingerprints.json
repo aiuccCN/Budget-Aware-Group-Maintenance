@@ -1,0 +1,59 @@
+{
+  "python": "3.13.9",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "torch": "2.12.0.dev20260316+cu128"
+  },
+  "engine": {
+    "c5_v004_domain_and_physics.py": "e1f7091f3f1cd11c49f32051c0db586aaeef7c7fa75ac946edadf542e48ddf7c",
+    "c5_v004_env_and_inheritance.py": "fe2d3310f4f0d0398feb26526ac306e33ca74ee7ed288157bd65028aeb7bfe6e",
+    "c5_v004_equipment_actions.py": "1c5e9098e8bb041dca8b572a56ba56f2164384af47be8c448d92c283e0684418",
+    "c5_v004_metrics_and_baselines.py": "fa1502b53432657eecf7f5ce9e2aa2a8e1c16ec809e3472d341b1bb08c5af6b2",
+    "c5_v004_static_planner_milp.py": "1105df93b1fd7adcbbb1eb4ec3164f3f7a5a5a47e4188b9aa59ec2c1d6028a46",
+    "init_terminal_cost_frozen.json": "0de826f68a54096970c39d3841828018afe3a63f4fca8530cf25a71990effcc2",
+    "predictor_4d_frozen.json": "da36710fef9745924b80c1fe245d1a89541d25fc875b3a26b4ff596428fe3e1e"
+  },
+  "full": {
+    "guard_c5_v004.py": "33e55bae9d7fec8042c12f9df5e9f07899f9e4551ba906104582cc5b7a030d95"
+  },
+  "modules": {
+    "basis": {
+      "basis.json": "db120e6aca10e0bd80450abe6f5190bb7a5c77a2c4995f0306ba0bc067eae133",
+      "basis.npz": "8dd262a8a56ae96b9b6b0894f73e2071aea866ff57d8e18cc008f1b2b2cdb408"
+    },
+    "relations": {
+      "configs/c4_final_v006.json": "dc5ad4ed981aecd486ede06dfb901445de06a8397fa85b60d439daff3a3b3379",
+      "configs/experiment.json": "e363389c07cc09a6d3fbbb3df1d0cd02d38b7d29133f759d31e8f33493628413",
+      "health_libraries/pressure_v3_001/c2_assets_p5.json": "7deeb1bfdf81f167743aff6a6aa1ce0779a48bc49927f61ab05ddf2faaa0d794",
+      "c34/__init__.py": "91cfaac9ad9c7e3a47cc5ad0d725da0070d8d003bc0a69f033b6db49640535d3",
+      "c34/c4_relations.py": "c2edd968d8a1b19ef9f9e25ef8d3e8110cb5482a31ca7160575ff525c973999a",
+      "c34/data.py": "2f72f700cdae5fd28d12be0999fa7ed71cd31774786cce8def628555c4acf5ad",
+      "c34/full_protocol.py": "3c9997dea9218b2136076702239c3ca247566497bdf8023b974f5f9eb6e38f11",
+      "c34/native.py": "5e1e9fd4f895dee0da5c797eb3cf8f834e6ec59c0369d1a309a43241d447fb0b",
+      "c34/native_estimation.py": "e3f820378505104491b7c350ec59fa9fd2fefa407eb80c0591f6c8de70497173",
+      "c34/rep_assets.py": "40c4b7df368e85948de583c93f05ba483aab9674f2d8feb3438f326182a2f55b",
+      "c34/scenarios.py": "882002764f9e0e36eecc595c6652c4d69ba043e1cdeb520bd9f3dfc8d5d26fd6"
+    },
+    "fit": {
+      "c4v011_fit.py": "69c4816eaad2198c5d76be014056456df717ae0d822ce33fd1db82d0d5f90448",
+      "cache_refit/relation_gates_151_w1000.json": "2423492567d62c00f7f25127945bfcc9de569cc9ce21827d5d12e6fca40995e6"
+    },
+    "operator": {
+      "c4/c4v014_operator.py": "e1332015f1941ae4b2a598486c9b8a1c597c61042fc480390f38c0c7a13da112",
+      "c4/models/c4_v014_operator_frozen.pt": "e7d4e04e48407d245f0db2074ce86580567e86421ce58524f5f4d91c730a25f3",
+      "v014_common/guard.py": "5ad3b9fed33c1a5ddb9001052c83bdf6638f1672319e29ab82bc7dcfff4ea939"
+    },
+    "decoder": {
+      "coupled_readout.py": "68c8be157f58826367ed1c74f7b3e0e05853c5bccb3b37f56df2e906702943c1"
+    },
+    "tables": {
+      "parameters.json": "0fce64ad69b92111977ef219b7596584bb577f7da2f13fe2ba3282f0f00da993",
+      "original_eos_tables.json": "9f6c549b4910608c0232741d5f9a39ec50d5f72b234bec9eaefd3ab5c99fdaf5"
+    }
+  },
+  "checks": {
+    "expected.csv": "4e73d77cd15da6953bcf9fd19fade52c7eeee49373f2d202f6781e29f3813545",
+    "responses.json.gz": "1e9d8d4bb1d082e23e95437337533cde3188422e29a12a09b389e145c6e6f1bd"
+  }
+}

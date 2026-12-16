@@ -1,0 +1,5 @@
+coordinate,parameter,initial_drift_mean,initial_drift_var,persistence,level_innovation_var,drift_innovation_var
+1,RH heat transfer,0.01442,4e-05,0.92,2.944e-05,2e-06
+2,RH flow resistance,0.01622,4e-05,0.985,2.944e-05,1.5e-05
+3,LP flow capacity,0.01634,4e-05,0.985,2.944e-05,6e-06
+4,LP isentropic efficiency,0.0168,4e-05,0.985,2.944e-05,2e-06

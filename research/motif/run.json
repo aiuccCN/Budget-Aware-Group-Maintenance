@@ -1,0 +1,16 @@
+{
+  "sha256": "47286ebcb9fba48ce7847fb42455ce3e1ab2b3d95a269196192ca8fa9800b724",
+  "scored_folds": 4602,
+  "max_scaled_check_error": 2.463758446296802e-10,
+  "ranks_shared": [
+    26
+  ],
+  "ranks_single": [
+    8,
+    11,
+    12
+  ],
+  "negative_operating_margin": 32,
+  "points": 47650,
+  "elapsed_s": 187.96487590007018
+}

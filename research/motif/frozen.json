@@ -1,0 +1,39 @@
+{
+  "source_ids": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08"
+  ],
+  "source_role": "16 original A/B input schedules, freshly simulated under P5",
+  "dictionary": "12 seven-channel cubic spline shapes, first 151 samples at 100 s from the native 20,000 s basis",
+  "window_generator": "Frozen neural thermal operator, constant commands and steady four-loss snapshots",
+  "hashes": {
+    "ch2_closed_loop_basis_npz": "8dd262a8a56ae96b9b6b0894f73e2071aea866ff57d8e18cc008f1b2b2cdb408",
+    "ch2_closed_loop_basis_json": "db120e6aca10e0bd80450abe6f5190bb7a5c77a2c4995f0306ba0bc067eae133",
+    "ch2_closed_loop_model_json": "5729e2221f90106f4c667bebc83407cdac11d7f8cbf58b498b8cc42993f41b44",
+    "ch4_v006_config": "dc5ad4ed981aecd486ede06dfb901445de06a8397fa85b60d439daff3a3b3379",
+    "ch4_local_relation_gates_151": "2423492567d62c00f7f25127945bfcc9de569cc9ce21827d5d12e6fca40995e6",
+    "ch4_frozen_operator_pt": "e7d4e04e48407d245f0db2074ce86580567e86421ce58524f5f4d91c730a25f3",
+    "ch4_frozen_protocol_json": "a932f4c50df2340ba0e1aca507425917ca6c847f65fa2b7753f479fed5be931e",
+    "c4v011_fit.py": "69c4816eaad2198c5d76be014056456df717ae0d822ce33fd1db82d0d5f90448",
+    "protocol.md": "485c0331e26137b5fd290e1356435572978b24b1e6630229d0e324f66f1bb542",
+    "generate_motif.py": "bf96ab3a1e3ff4a8a091caf82ff1cb1d681994a029f23b9890208a8510a5a1ef",
+    "verify_motif.py": "80ea20e473aff811a9299904e48611fdbc25d38154e7405983663ef4cc413a2c",
+    "execution_protocol.json": "a44c063a89c8222c7610720d0d183ff5e771c1f3dd30172e86c365f435718d5d",
+    "c5_v004_env_and_inheritance.py": "4472f707bc7e2b52e1d8822223f14af712cd6857ca5102d0d7f2524c51918a5f",
+    "c5_v004_domain_and_physics.py": "1f706a680cfdcb637739404e9e31f6a3902fb8f5ffdd83bb8174dd5a672e79e1"
+  }
+}

@@ -1,0 +1,12 @@
+stage,at_risk,reason,count
+A,202,eligible,202
+B,202,eligible,169
+B,202,new_offline_job,3
+B,202,no_remaining_period,3
+B,202,online_soot_blowing,23
+B,202,standby_to_cycle_end,4
+C,169,eligible,163
+C,169,new_offline_job,1
+C,169,no_remaining_period,1
+C,169,online_soot_blowing,3
+C,169,standby_at_review,1

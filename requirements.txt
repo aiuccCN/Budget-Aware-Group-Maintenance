@@ -1,0 +1,4 @@
+# Recalculation and the rolling MILP examples, tested on CPython 3.13.9.
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.16.3

@@ -1,0 +1,17 @@
+{
+  "seed": 71030,
+  "id": "test_v004_fresh_coupled_003",
+  "model": "V14b",
+  "common_history": "Identical through period 17 and common estimates at review 18",
+  "rng_arrays_sha256": {
+    "load_schedule_mw": "9860c95aa130ce4ed3e73994d20d9ee4d6e4ec477024af300c6501fc17892a83",
+    "init_d": "400f18af3b0df0ca8c1a11bf0ce049f560dacb3887c4a761007d8581ae35cfac",
+    "init_v_age": "31777816757ecaf2e3fa27a0f7ba5e1a55da75b408fdee0b0647192eb62995e5",
+    "base_drift": "6103142e41d2b769186889b89904b985e2c9f55dbb67141181a53a75a00cced4",
+    "coupling_mat": "009f1500f2264f0cc9d4161bfea09207ad1835368a283b64e957fd659a9e2655",
+    "process_shocks": "81efb9dbc6f37b72523d8de411cd0cdab3fff5c0d026ddf4d4bf8dacd5da63c2",
+    "repair_z_shocks": "95aea5942033b973f9e1625055e9c01f76faa800d24c8ca0e1d3647655fc646f",
+    "corrupt_windows": "17b0761f87b081d5cf10757ccc89f12be355c70e2e29df288b65b30710dcbcd1",
+    "obs_seed_per_step": "5782f09503adb2f61a5662c188c36fd6d078db298882ecc1ba6ac01742e70663"
+  }
+}

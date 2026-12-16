@@ -1,0 +1,3 @@
+seed,scenario,period,old_RH,old_LP,new_RH,new_LP,old_cost,new_cost,old_hours,new_hours
+35172084,sensor_bias,32,1,2,2,2,61.80574084026914,50.72556843286137,216.0,144.0
+35172890,corrupted_unknown,27,1,2,2,2,56.66737140116119,57.43205751573512,144.0,144.0

@@ -1,0 +1,5 @@
+coordinate,one_step,post_repair,product
+RH_heat_transfer,1.153,0.7,0.8070999999999999
+RH_resistance,0.35,1.1024,0.38584
+LP_flow_capacity,0.4741,1.0785,0.51131685
+LP_efficiency,0.35,1.3011,0.45538499999999993

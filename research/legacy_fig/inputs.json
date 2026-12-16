@@ -1,0 +1,61 @@
+{
+  "source_sha256": {
+    "sample2.csv": "a7e0baea958f7cf058a171a90c136d23f29423e3342308b4f5618cccd40a12a8",
+    "sample3.csv": "ee30becbc2dcce748a8b1482837a984d704bfda3abcae765abd82f14b2196fbf",
+    "sample4.csv": "5e61a6c8398f642f5ca7d19740bfc10a7512ac183f8fc3e781e1b8ec9778bc67",
+    "prospective.py": "fc2c948b1fd5fcba1e1e8e3b6d8d8aa63dd7fefe44deb63d2c73d09826e8f8c5",
+    "collect3.py": "5cd2c339e5831e28e8103a0495ad462ecddfc74cf07c3f8d78ef1198944e8353",
+    "replay.py": "93a3d7ffa5fb1effe784ba60d5738871df8025fbd6bd7a8fef6e67a1d4bd92e0",
+    "validation.py": "4532722e67b239733940f1f3cffea61ebd8e62933066056ee8353d74168c062c",
+    "margin_shift.py": "e4d8d3dc3b7c063de0569979eb04067014c6fad6aef3675c5756ea1f6e82bc00",
+    "margin_shift.csv": "54e495f9d1a7f452afd7e31577371a2ab4a584b67d251dee2608ceee4729aafd",
+    "fig411.py": "892554b9b30439915b4282c24c2cbfe9cfab447b5cadc1ccea27f090237e0665",
+    "fig612timing.py": "1c7a1efb96a7b459d3e33f771f2f360072e26da5f1b1393ec473ae9599363ea2",
+    "Fig4.pdf": "d0cf3c95a0a1de9c738df55374a83063615de554415862aff17f31a32ed99206",
+    "Fig6.pdf": "c097d47dd534623c5e9fb0546995f30e644a2ed9274b0486a6e49cb6d1bac8e4"
+  },
+  "data_sha256": {
+    "states.csv": "af8fb30890b89fdb2a9120b764db9d9c1cd0d207b6d0bed698e04e4aaa162195",
+    "endpoints.csv.gz": "7933bd8a184661ab966e6d256a4a7eb3625580a8fc086695344aa212eb6ed91b"
+  },
+  "fig4": {
+    "source_seed_offsets": {
+      "2": 2251000,
+      "3": 3461000,
+      "4": 4571000
+    },
+    "retained": {
+      "2": 77,
+      "3": 90,
+      "4": 80
+    },
+    "histories_each": 120,
+    "dp_limit_Pa": 2400,
+    "dp_scale_Pa": 625,
+    "hydraulic_coefficients": [
+      158.6322808090499,
+      1287.741001374611
+    ]
+  },
+  "fig6": {
+    "base_charge": 4.2,
+    "threshold_charge": 16,
+    "layout_units": "positions on the original diagram, not time values",
+    "review": 84,
+    "joint_and_individual": {
+      "a": [
+        149,
+        229
+      ],
+      "b": [
+        229,
+        149
+      ]
+    },
+    "crossings": [
+      116,
+      189,
+      258
+    ]
+  }
+}

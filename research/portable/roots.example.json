@@ -1,0 +1,8 @@
+{
+  "basis": "./local/basis",
+  "relations": "./local/relations",
+  "fit": "./local/fit",
+  "operator": "./local/operator",
+  "decoder": "./local/decoder",
+  "tables": "./local/tables"
+}
