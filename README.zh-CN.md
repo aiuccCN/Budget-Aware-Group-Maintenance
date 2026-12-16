@@ -37,6 +37,17 @@ python -B verify.py --quick
 
 完整生成新轨迹还需要本地仿真软件、物性库和模型资产。[上游训练代码](upstream/README.md) 和 [算法说明](research/README.md) 列出了适用范围。
 
+## 许可与数据署名
+
+| 材料 | 许可 |
+| --- | --- |
+| 源代码及配套软件说明 | [MIT](LICENSE) |
+| 纯仿真数据，包括归档输入、仿真轨迹和评价结果 | [CC BY 4.0](LICENSE-DATA.txt) |
+
+数据许可覆盖 `simulation/data/` 下的全部文件和 `research/` 内的纯仿真数据，包括 CSV 文件、压缩记录、测试算例、示例数组和以 JSON 保存的仿真结果。代码许可覆盖算法实现、运行配置和随代码提供的拟合参数。第三方软件、商业物性库和企业保密数据均不在本次授权范围内。
+
+**数据署名示例**　Budget-Aware-Group-Maintenance contributors (2026). *Synthetic data for Budget-aware grouping of turbine and reheater maintenance under variable load*. [数据来源](https://github.com/aiuccCN/Budget-Aware-Group-Maintenance) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。如对数据做过修改，请注明改动。
+
 ## 论文引用
 
 当前为匿名未发表手稿。采用本文方法、代码或合成数据时，请优先引用配套论文。

@@ -1,5 +1,6 @@
 cff-version: 1.2.0
 message: "If you use the method, code or synthetic data, please cite the accompanying manuscript. The author list is withheld during anonymous review."
+license: MIT
 type: software
 title: "Companion code for Budget-aware grouping of turbine and reheater maintenance under variable load"
 authors:

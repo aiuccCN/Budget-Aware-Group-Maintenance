@@ -49,6 +49,17 @@ The manuscript combines simulations under synthetic and field-derived load profi
 
 Archived responses reproduce the supplied examples. New thermal trajectories and full training require separate simulation software, thermodynamic properties and model assets. See the [reproduction guide](research/README.md) for the distinction between executable checks and source supplied for inspection.
 
+## Licenses
+
+| Material | License |
+| --- | --- |
+| Source code and accompanying software documentation | [MIT](LICENSE) |
+| Synthetic simulation data, including archived inputs, trajectories and evaluation results | [CC BY 4.0](LICENSE-DATA.txt) |
+
+The data license covers all files under `simulation/data/` and the synthetic datasets in `research/` (CSV files, compressed records, archived test cases, example arrays and simulation results in JSON). The code license covers the implementation, its configuration and the fitted parameters supplied with it. Third-party software, commercial property databases and confidential plant records are outside this release.
+
+**Data attribution.** Budget-Aware-Group-Maintenance contributors (2026). *Synthetic data for Budget-aware grouping of turbine and reheater maintenance under variable load*. [Source](https://github.com/aiuccCN/Budget-Aware-Group-Maintenance) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please indicate any changes to the data.
+
 ## Citation
 
 If you use this method, implementation or synthetic dataset, please cite the manuscript.

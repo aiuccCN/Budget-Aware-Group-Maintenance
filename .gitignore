@@ -283,3 +283,4 @@
 !/simulation/data/validation_tuned/executed_periods.csv.gz
 !/simulation/data/validation_tuned/fixed.csv
 !/simulation/data/validation_tuned/screening.csv
+!/LICENSE-DATA.txt
